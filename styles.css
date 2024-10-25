@@ -199,7 +199,7 @@ footer {
 }
 
 footer a {
-    color: var(--link-color)
+    color: var(--link-color);
     text-decoration: none;
 }
 
