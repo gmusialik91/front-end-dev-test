@@ -2,10 +2,11 @@
     --font-main: 'Arial', sans-serif;  
     --font-alt: 'Georgia', serif;      
     --text-color: #333;         
-    --background-color: #f5f5f5; 
+    --background-color: rgba(240, 240, 240, 0.5); 
     --link-color: #3498db;      
     --link-hover-color: #2980b9; 
     --link-active-color: #7300e6;
+    --box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
 }
 
 * {
@@ -126,3 +127,40 @@ nav {
     position: relative;
 }
 
+.index-sections {
+    display: flex;
+    flex-wrap: wrap;
+    flex-direction: row;
+    justify-content: space-between;
+    gap: 20px;
+    padding: 20px;
+}
+
+.index-card {
+    background-color: var(--background-color);
+    padding: 20px;
+    width: 30%;
+    box-shadow: var(--box-shadow);
+    text-align: center;
+    border-radius: 10px;
+}
+
+.index-card img {
+    width: 100%;
+    height: auto;
+    margin-bottom: 15px;
+}
+
+.text-card {
+    padding: 20px;
+    background-color: var(--background-color);
+}
+
+#indy-card {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+#indy-card:hover {
+    transform: scale(1.1);
+    box-shadow: 0 8px 16px rgba(185, 145, 11, 0.5)
+}
