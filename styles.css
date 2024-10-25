@@ -19,6 +19,13 @@ html {
     font-size: 16px;
 }
 
+header {
+    background: linear-gradient(to bottom, #000F5D 50%, #D59F0F);
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+
 body {
     font-family: var(--font-main);
     background-image: url("indianaHero.webp");
@@ -47,7 +54,7 @@ nav a {
 }
 
 nav {
-    background-color: rgb(230, 255, 92);
+    background-color: #D59F0F;
 }
 
 .hero {
