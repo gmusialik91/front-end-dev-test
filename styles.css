@@ -2,11 +2,11 @@
     --font-main: 'Arial', sans-serif;  
     --font-alt: 'Georgia', serif;      
     --text-color: #333;         
-    --background-color: rgba(240, 240, 240, 0.5); 
+    --background-color: rgba(240, 240, 240, 0.6); 
     --link-color: #3498db;      
     --link-hover-color: #2980b9; 
     --link-active-color: #7300e6;
-    --box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    --box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
 }
 
 * {
@@ -163,4 +163,29 @@ nav {
 #indy-card:hover {
     transform: scale(1.1);
     box-shadow: 0 8px 16px rgba(185, 145, 11, 0.5)
+}
+
+.index-wrapper {
+    display: flex;
+    flex-direction: row;
+    gap: 20px;
+    padding: 20px;
+    max-width: 100%;
+}
+
+.index-content {
+    flex: 2;
+    padding: 20px;
+    background-color: var(--background-color);
+    box-shadow: var(--box-shadow);
+    border-radius: 10px;
+}
+
+.index-aside {
+    flex: 1;
+    padding: 20px;
+    background-color: var(--background-color);
+    box-shadow: var(--box-shadow);
+    border-radius: 10px;
+    position: relative;
 }
