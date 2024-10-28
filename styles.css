@@ -251,6 +251,10 @@ nav a:active {
     position: relative;
 }
 
+.index-aside img {
+    width: 100%;
+}
+
 .contact-form-section {
     max-width: 600px;
     margin: 0 auto;
