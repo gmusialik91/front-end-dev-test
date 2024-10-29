@@ -422,9 +422,22 @@ caption {
     font-size: 1.1rem;
 }
 
+#shortPage {
+    height: 100%;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+}
+
+.sources-section {
+    flex: 1; 
+    padding: 20px;
+}
+
 .sources-section h2 {
     text-align: center;
-    font-size: 1.7rem;
+    font-size: 2.1rem;
     text-shadow: var(--text-outline);
 }
 
