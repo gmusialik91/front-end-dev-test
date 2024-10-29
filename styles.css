@@ -421,3 +421,40 @@ caption {
     text-align: center;
     font-size: 1.1rem;
 }
+
+.sources-section h2 {
+    text-align: center;
+    font-size: 1.7rem;
+    text-shadow: var(--text-outline);
+}
+
+.sources-section ul {
+    list-style-type: none;
+    padding: 0;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+}
+
+.sources-section li {
+    margin: 10px auto;
+    background-color: rgba(240, 240, 240, 0.8);
+    width: 250px;
+
+}
+
+.sources-section a {
+    text-decoration: none;
+    color: var(--link-color);
+    font-size: 1.2rem;
+}
+
+.sources-section a:hover {
+    color: var(--link-hover-color);
+    text-decoration: underline;
+}
+
+.sourses-section a:active {
+    color: var(--link-active-color);
+    text-decoration: underline;
+}
