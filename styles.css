@@ -284,11 +284,13 @@ nav a:active {
 .index-content ol {
     max-width: 80%;
     margin: auto;
-
     box-shadow: var(--box-shadow);
     font-size: 1.4rem;
     line-height: 1.8;
+}
 
+.index-content p {
+    margin-left: 10%;
 }
 
 .index-content ol li {
